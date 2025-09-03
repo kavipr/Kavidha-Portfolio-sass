@@ -1,0 +1,16 @@
+//color
+
+$dark-background: #121e28;
+$dark-text: #f0f0f0;
+$primary-color: #fd715c;
+
+// theme
+:root {
+    background-color: $dark-background;
+    color: $dark-text;
+}
+
+.dark {
+    background-color: $dark-background;
+    color: $dark-text;
+}

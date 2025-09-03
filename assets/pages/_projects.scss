@@ -1,0 +1,47 @@
+@use '../abstract/mixins' as mixins;
+
+.project-section {
+    padding: 4rem 9rem;
+
+    h2 {
+        text-align: left;
+        padding-top: 1rem;
+        padding-bottom: 2rem;
+    }
+
+    &--boxes {
+        display: flex;
+        column-gap: 30px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    &--box {
+        border: 1px solid #010d18;
+        background: #010d18;
+        width: 325px;
+        margin-bottom: 30px;
+    }
+
+    &--images {
+        filter: grayscale(100%);
+        width: 325px;
+
+        &:hover {
+            filter: grayscale(0%);
+            cursor: pointer;
+        }
+    }
+
+    &--title {
+        color: #afacac;
+        padding: 20px 0px 0px 20px;
+
+
+    }
+
+    &--desc {
+        padding: 10px 0px 30px 20px;
+        color: #afacac;
+    }
+}

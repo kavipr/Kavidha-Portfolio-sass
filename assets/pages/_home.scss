@@ -1,0 +1,168 @@
+@use '../abstract/variable' as var;
+@use '../abstract/mixins' as mixins;
+@use'../base/global' as global;
+@use '../components/animation' as anim;
+
+.home-section {
+    padding: 3rem 10rem;
+    display: flex;
+
+    @include mixins.responsive(xs) {
+        padding: 1rem 2rem;
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+    }
+
+    &--contents {
+        color: $dark-text;
+        justify-content: center;
+        padding-right: 2rem;
+
+    }
+
+    &--title {
+        font-weight: bolder;
+        padding-top: 1rem;
+        letter-spacing: 3px;
+
+        .tiny-color {
+            color: $primary-color;
+            padding-left: 5px;
+        }
+    }
+
+    &--subtitle {
+        padding-top: 1rem;
+    }
+
+    &--desc {
+        padding-top: 2rem;
+        overflow: hidden;
+        min-height: 150px;
+
+        & span.typed-text {
+            font-weight: normal;
+            color: $primary-color;
+        }
+
+        & span.cursor {
+            display: inline-block;
+            background-color: #ccc;
+            margin-left: 0.1rem;
+            width: 3px;
+            animation: blink 1s infinite;
+        }
+
+        & span.cursor.typing {
+            animation: none;
+        }
+
+
+
+
+        @include mixins.responsive(xs) {
+            font-size: 30px;
+        }
+
+    }
+
+    &--buttons {
+        display: flex;
+
+        .btn-primary {
+            @extend .btn;
+            background-color: $primary-color ;
+            border: 1px solid $primary-color;
+            color: $dark-text;
+
+            &:hover {
+                background-color: transparent;
+                color: $dark-text;
+                border: 1px solid $dark-text;
+            }
+        }
+
+        .btn-secondary {
+            @extend .btn;
+            background-color: $dark-text;
+            color: $dark-background;
+            border: 1px solid $dark-text;
+
+            &:hover {
+                background-color: transparent;
+                border: 1px solid $primary-color;
+                color: $dark-text;
+            }
+        }
+
+    }
+
+    &--image {
+        img {
+            width: 400px;
+            border-radius: 10px;
+            border: 1px solid $dark-background;
+
+            @include mixins.responsive(xs) {
+                width: 300px;
+                margin-top: 20px;
+            }
+        }
+    }
+
+    &--technologies {
+
+        background: #12161a;
+
+        ul {
+            display: flex;
+            padding: 1rem 5rem;
+            justify-content: space-between;
+        }
+
+        li {
+            padding-right: 3rem;
+            font-size: 20px;
+            color: gray;
+        }
+
+    }
+}
+
+#marquee {
+    position: static;
+    top: 0;
+    left: 0;
+    width: var(--marquee-width);
+    overflow: hidden;
+    pointer-events: none;
+    white-space: no-wrap;
+}
+
+.marquee__inner {
+    width: fit-content;
+    display: flex;
+    position: relative;
+    transform: translate3d(100%);
+    animation: marquee 8s ease-in-out infinite;
+    opacity: 0;
+    transition: opacity 0.1s;
+}
+
+#marquee .marquee__inner {
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    --marquee-width: 100vw;
+    --offset: 50vw;
+    --move-initial: calc(-25% + var(--offset));
+    --move-final: calc(-50% + var(--offset));
+    --item-font-size: 10vw;
+    counter-reset: menu;
+    animation-play-state: running;
+    opacity: 1;
+    transition-duration: 0.4s;
+}

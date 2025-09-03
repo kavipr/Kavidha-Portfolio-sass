@@ -1,0 +1,42 @@
+@use '../abstract/variable' as var;
+@use '../abstract/mixins' as mixins;
+
+.footer {
+    padding: 2rem 10rem;
+    background: #010d18;
+
+    &--contents {
+        text-align: center;
+
+        h2 {
+            color: #afacac;
+            font-size: 20px;
+
+
+        }
+
+        p {
+            color: #afacac;
+            padding-top: 1rem;
+        }
+
+        .webservice ul {
+
+            display: flex;
+            text-align: center;
+            justify-content: center;
+            column-gap: 20px;
+            padding-top: 1rem;
+
+
+            li>a>img {
+                filter: invert(100%);
+                /* For older browser compatibility, include vendor prefixes */
+                -webkit-filter: invert(100%);
+                width: 20px;
+            }
+
+        }
+
+    }
+}

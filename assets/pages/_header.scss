@@ -1,0 +1,46 @@
+@use '../abstract/variable' as var;
+@use '../abstract/mixins' as mixins;
+
+.header {
+    display: flex;
+    padding: 2rem 10rem;
+    justify-content: space-between;
+
+    @include mixins.responsive(xs) {
+        padding: 1rem 1rem;
+    }
+
+    &--logo {
+        h6 {
+            font-weight: bolder;
+            font-size: x-large;
+
+            @include mixins.responsive(xs) {
+                font-size: medium;
+            }
+        }
+
+
+    }
+
+    &--links {
+        @include mixins.responsive(xs) {
+            display: none;
+        }
+
+        ul {
+            display: flex;
+            text-decoration: none;
+
+        }
+
+        .menu-item a {
+            text-decoration: none;
+            margin-right: 2rem;
+            color: $dark-text;
+
+        }
+
+
+    }
+}

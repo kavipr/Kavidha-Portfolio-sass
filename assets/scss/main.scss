@@ -1,0 +1,18 @@
+//Abstract
+@import '../abstract/variable';
+@import '../abstract/mixins';
+
+//Base
+@import '../base/font';
+@import '../base/reset';
+@import '../base/spacing';
+//Components
+
+@import '../components/animation';
+//Page
+
+@import '../pages/header';
+@import '../pages/home';
+@import '../pages/about';
+@import '../pages/projects';
+@import '../pages/footer';
