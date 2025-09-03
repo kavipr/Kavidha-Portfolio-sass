@@ -5,6 +5,26 @@
     padding: 2rem 10rem;
     background: #010d18;
 
+    @include mixins.responsive(xs) {
+        padding: 1rem 2rem;
+    }
+
+    @include mixins.responsive(sm) {
+        padding: 1rem 2rem;
+    }
+
+    @include mixins.responsive(md) {
+        padding: 1rem 2rem;
+    }
+
+    @include mixins.responsive(lg) {
+        padding: 1rem 2rem;
+    }
+
+    @include mixins.responsive(xlg) {
+        padding: 1rem 2rem;
+    }
+
     &--contents {
         text-align: center;
 

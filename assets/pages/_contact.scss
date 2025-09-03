@@ -5,6 +5,25 @@
 .contact-section {
     padding: 4rem 10rem;
 
+    @include mixins.responsive(xs) {
+        padding: 1rem 2rem;
+    }
+
+    @include mixins.responsive(sm) {
+        padding: 1rem 2rem;
+    }
+
+    @include mixins.responsive(md) {
+        padding: 1rem 2rem;
+    }
+
+    @include mixins.responsive(lg) {
+        padding: 1rem 2rem;
+    }
+
+    @include mixins.responsive(xlg) {
+        padding: 4rem 10rem;
+    }
 
     &--mail>a {
         color: #f0f0f0;
@@ -16,7 +35,22 @@
 
     &--phone {
         margin-top: 2rem;
-        ;
+
+        @include mixins.responsive(xs) {
+            margin-bottom: 1rem;
+        }
+
+        @include mixins.responsive(sm) {
+            margin-bottom: 1rem;
+        }
+
+        @include mixins.responsive(md) {
+            margin-bottom: 1rem;
+        }
+
+        @include mixins.responsive(xl) {
+            padding: 1rem 2rem;
+        }
 
         >a {
 

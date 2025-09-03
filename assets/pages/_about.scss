@@ -1,9 +1,35 @@
 @use '../abstract/mixins' as mixins;
+@use '../abstract/variable' as var;
 
 .about-section {
     padding: 4rem 10rem;
     display: flex;
     column-gap: 5rem;
+
+    @include mixins.responsive(xs) {
+        padding: 1rem 2rem;
+        flex-direction: column;
+    }
+
+    @include mixins.responsive(sm) {
+        padding: 1rem 2rem;
+        flex-direction: column;
+    }
+
+    @include mixins.responsive(md) {
+        padding: 1rem 2rem;
+        flex-direction: column;
+    }
+
+    @include mixins.responsive(lg) {
+        padding: 1rem 2rem;
+        flex-direction: column;
+    }
+
+    @include mixins.responsive(xlg) {
+        flex-direction: row;
+        padding: 4rem 10rem;
+    }
 
     &--steps {
         .box {
@@ -16,6 +42,22 @@
             padding: 1rem;
             margin-top: 1rem;
             border-radius: 5px;
+
+            @include mixins.responsive(xs) {
+                min-width: auto;
+            }
+
+            @include mixins.responsive(sm) {
+                min-width: auto;
+            }
+
+            @include mixins.responsive(md) {
+                min-width: auto;
+            }
+
+            @include mixins.responsive(lg) {
+                justify-content: center;
+            }
 
             img {
                 filter: invert(100%);
@@ -36,6 +78,14 @@
 
 
     &--info {
+        @include mixins.responsive(xs) {
+            margin-top: 1rem;
+        }
+
+        @include mixins.responsive(sm) {
+            margin-top: 1rem;
+        }
+
         h2 {
             margin-bottom: 1rem;
         }
@@ -50,10 +100,55 @@
         column-gap: 5rem;
         margin-top: 2rem;
 
+        @include mixins.responsive(xs) {
+            flex-direction: column;
+            text-align: center;
+            row-gap: 20px;
+        }
+
+        @include mixins.responsive(sm) {
+            flex-direction: column;
+            text-align: center;
+            row-gap: 20px;
+        }
+
+        @include mixins.responsive(md) {
+            flex-direction: column;
+            text-align: center;
+            row-gap: 20px;
+        }
+
+        @include mixins.responsive(lg) {
+            flex-direction: row;
+            justify-content: space-evenly;
+        }
 
         & .count-box {
             //border: 1px solid red;
             padding: 5px;
+
+            @include mixins.responsive(xs) {
+                padding: 15px;
+                border: 1px solid $dark-text;
+            }
+
+            @include mixins.responsive(sm) {
+                padding: 15px;
+                border: 1px solid $dark-text;
+            }
+
+            @include mixins.responsive(md) {
+                padding: 15px;
+            }
+
+            @include mixins.responsive(lg) {
+                padding: 1rem 3rem;
+            }
+
+            @include mixins.responsive(xlg) {
+                padding: 5px;
+                border: none;
+            }
 
             .counter {
                 display: contents;

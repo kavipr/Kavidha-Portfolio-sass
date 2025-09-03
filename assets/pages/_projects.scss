@@ -3,10 +3,38 @@
 .project-section {
     padding: 4rem 9rem;
 
+    @include mixins.responsive(xs) {
+        padding: 1rem 2rem;
+    }
+
+    @include mixins.responsive(sm) {
+        padding: 1rem 2rem;
+    }
+
+    @include mixins.responsive(md) {
+        padding: 1rem 2rem;
+    }
+
+    @include mixins.responsive(lg) {
+        padding: 1rem 2rem;
+    }
+
+    @include mixins.responsive(xl) {
+        padding: 1rem 2rem;
+    }
+
     h2 {
         text-align: left;
         padding-top: 1rem;
         padding-bottom: 2rem;
+
+        @include mixins.responsive(xs) {
+            text-align: center;
+        }
+
+        @include mixins.responsive(sm) {
+            text-align: center;
+        }
     }
 
     &--boxes {
@@ -21,11 +49,27 @@
         background: #010d18;
         width: 325px;
         margin-bottom: 30px;
+
+        @include mixins.responsive(lg) {
+            width: 400px;
+        }
+
+        @include mixins.responsive(xlg) {
+            width: 500px;
+        }
     }
 
     &--images {
         filter: grayscale(100%);
         width: 325px;
+
+        @include mixins.responsive(lg) {
+            width: 400px;
+        }
+
+        @include mixins.responsive(xlg) {
+            width: 500px;
+        }
 
         &:hover {
             filter: grayscale(0%);

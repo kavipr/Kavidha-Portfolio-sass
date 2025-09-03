@@ -32,7 +32,7 @@ $directions: top, right, bottom, left;
 
         //@debug $direct;
         .p#{str-slice($direction,0,1)}-#{$space} {
-            margin-#{$direction}: #{$space}rem ! important;
+            padding-#{$direction}: #{$space}rem ! important;
         }
     }
 

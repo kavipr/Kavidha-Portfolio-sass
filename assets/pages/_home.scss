@@ -14,12 +14,45 @@
         text-align: center;
     }
 
+    @include mixins.responsive(sm) {
+        padding: 1rem 2rem;
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+    }
+
+    @include mixins.responsive(md) {
+        padding: 1rem 2rem;
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+    }
+
+    @include mixins.responsive(lg) {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    @include mixins.responsive(xlg) {
+        padding: 3rem 10rem;
+        text-align: left;
+    }
+
     &--contents {
         color: $dark-text;
         justify-content: center;
         padding-right: 2rem;
 
+        @include mixins.responsive(md) {
+            padding: 0 ! important;
+        }
+
+        @include mixins.responsive(lg) {
+            width: 600px;
+        }
     }
+
+
 
     &--title {
         font-weight: bolder;
@@ -65,10 +98,28 @@
             font-size: 30px;
         }
 
+        @include mixins.responsive(sm) {
+            font-size: 30px;
+        }
+
+        @include mixins.responsive(md) {
+            font-size: 30px;
+        }
+
+
     }
 
     &--buttons {
         display: flex;
+
+        @include mixins.responsive(xs) {
+            margin-top: 0 ! important;
+        }
+
+        @include mixins.responsive(sm) {
+            margin-top: 0 ! important;
+            justify-content: center;
+        }
 
         .btn-primary {
             @extend .btn;
@@ -96,6 +147,9 @@
             }
         }
 
+        @include mixins.responsive(xlg) {
+            justify-content: left;
+        }
     }
 
     &--image {
@@ -107,6 +161,24 @@
             @include mixins.responsive(xs) {
                 width: 300px;
                 margin-top: 20px;
+            }
+
+            @include mixins.responsive(sm) {
+                width: auto;
+                margin-top: 20px;
+            }
+
+            @include mixins.responsive(md) {
+                width: auto;
+
+            }
+
+            @include mixins.responsive(lg) {
+                width: 300px;
+            }
+
+            @include mixins.responsive(xlg) {
+                width: 400px;
             }
         }
     }

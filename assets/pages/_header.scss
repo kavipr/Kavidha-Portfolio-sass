@@ -5,42 +5,119 @@
     display: flex;
     padding: 2rem 10rem;
     justify-content: space-between;
+    align-items: center;
 
     @include mixins.responsive(xs) {
-        padding: 1rem 1rem;
+        padding: 1rem 2rem;
     }
 
-    &--logo {
-        h6 {
-            font-weight: bolder;
-            font-size: x-large;
+    @include mixins.responsive(sm) {
+        padding: 1rem 2rem;
+    }
 
-            @include mixins.responsive(xs) {
-                font-size: medium;
+    @include mixins.responsive(md) {
+        padding: 1rem 2rem;
+    }
+
+    @include mixins.responsive(lg) {
+        padding: 2rem 4rem;
+    }
+
+    @include mixins.responsive(xlg) {
+        padding: 2rem 10rem;
+    }
+
+    .fa {
+        @include mixins.responsive(xs) {
+            font-size: 25px;
+            // margin-left: 5rem;
+
+            &.hidden {
+                display: none;
             }
         }
 
+        @include mixins.responsive(sm) {
+            font-size: 25px;
+            // margin-left: 28rem;
+        }
 
-    }
+        @include mixins.responsive(md) {
+            font-size: 25px;
+        }
 
-    &--links {
-        @include mixins.responsive(xs) {
+        @include mixins.responsive(lg) {
             display: none;
         }
 
-        ul {
-            display: flex;
-            text-decoration: none;
-
+        @include mixins.responsive(xlg) {
+            display: none;
         }
 
-        .menu-item a {
-            text-decoration: none;
-            margin-right: 2rem;
-            color: $dark-text;
-
+        @include mixins.responsive(xxlg) {
+            display: none;
         }
-
-
     }
+
+    &--logo {
+        font-size: 20px;
+    }
+
+    &--links {
+        display: flex;
+        column-gap: 25px;
+
+        @include mixins.responsive(xs) {
+            display: none;
+            position: fixed;
+            top: -100px;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background-color: $dark-background;
+            z-index: 1;
+            transition: 500ms;
+
+            &.show {
+                display: block;
+                top: 60px;
+            }
+
+            li {
+                padding: 20px;
+                text-align: center;
+
+                a {
+                    color: #fff;
+                }
+            }
+
+
+        }
+
+
+
+        @include mixins.responsive(sm) {
+            display: flex;
+        }
+
+        @include mixins.responsive(md) {
+            display: none;
+
+        }
+
+        & .menu-item>a {
+            color: $dark-text;
+            text-decoration: none;
+            font-size: medium;
+        }
+    }
+}
+
+.navbar-fixed {
+    position: fixed;
+    width: 100%;
+    background: $dark-background;
+    box-shadow: 1px 2px 5px $dark-background;
+    z-index: 9;
 }
