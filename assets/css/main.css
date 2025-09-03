@@ -924,6 +924,37 @@ h6 {
   color: #f0f0f0;
 }
 
+.contact-section {
+  padding: 4rem 10rem;
+}
+.contact-section--mail > a {
+  color: #f0f0f0;
+  text-decoration: none;
+  margin-top: -28px !important;
+  display: block;
+  padding-left: 40px;
+}
+.contact-section--phone {
+  margin-top: 2rem;
+}
+.contact-section--phone > a {
+  color: #f0f0f0;
+  text-decoration: none;
+  margin-top: -25px !important;
+  display: block;
+  padding-left: 40px;
+}
+
+:root {
+  background-color: #121e28;
+  color: #f0f0f0;
+}
+
+.dark {
+  background-color: #121e28;
+  color: #f0f0f0;
+}
+
 .footer {
   padding: 2rem 10rem;
   background: #010d18;

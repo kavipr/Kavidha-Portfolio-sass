@@ -1,0 +1,31 @@
+@use '../abstract/variable' as var;
+@use '../abstract/mixins' as mixins;
+
+
+.contact-section {
+    padding: 4rem 10rem;
+
+
+    &--mail>a {
+        color: #f0f0f0;
+        text-decoration: none;
+        margin-top: -28px ! important;
+        display: block;
+        padding-left: 40px;
+    }
+
+    &--phone {
+        margin-top: 2rem;
+        ;
+
+        >a {
+
+            color: #f0f0f0;
+            text-decoration: none;
+            margin-top: -25px ! important;
+            display: block;
+            padding-left: 40px;
+        }
+    }
+
+}
